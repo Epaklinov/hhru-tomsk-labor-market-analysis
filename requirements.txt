@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+networkx
+scipy
+scikit-learn
+sentence-transformers
+rapidfuzz
+tqdm
+pdfplumber
+gdown
+openpyxl
+ipywidgets
+Pillow==9.4.0
