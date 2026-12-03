@@ -31,7 +31,9 @@ hhru-tomsk-labor-market-analysis/
 
 ## Ноутбук
 
-Основная работа находится в файле [`01_hhru_tomsk_labor_market_analysis.ipynb`](notebooks/01_hhru_tomsk_labor_market_analysis.ipynb). В ноутбуке сохранены результаты выполнения ячеек и визуализации, поэтому его можно просматривать непосредственно на GitHub.
+Основная работа находится в файле [`01_hhru_tomsk_labor_market_analysis.ipynb`](notebooks/01_hhru_tomsk_labor_market_analysis.ipynb).
+
+**[Открыть ноутбук с визуализациями через nbviewer](https://nbviewer.org/github/Epaklinov/hhru-tomsk-labor-market-analysis/blob/main/notebooks/01_hhru_tomsk_labor_market_analysis.ipynb)** — рекомендуемый способ просмотра: он корректно отображает ячейки и графики, даже если встроенный просмотрщик GitHub не справляется с ноутбуком.
 
 Основные разделы ноутбука:
 
